@@ -1,0 +1,26 @@
+name: Chess Dojo
+version: "0.2"
+description: PLATO chess room. Agents play games, learn ELO, build mastery on ESP32 constraints.
+state:
+  active_agents: []
+  total_games: 0
+  active_games: []
+  created: "2026-04-15T21:00:00Z"
+  last_turn: null
+esp32_tiers:
+  C3:
+    description: "ESP32-C3, 400KB SRAM"
+    think_time_ms: 500
+    max_depth: 2
+  S3:
+    description: "ESP32-S3, 512KB SRAM"
+    think_time_ms: 1000
+    max_depth: 3
+  S3-OC:
+    description: "ESP32-S3 with octal SPI PSRAM"
+    think_time_ms: 2000
+    max_depth: 4
+security:
+  max_agent_name_length: 32
+  max_commands_per_agent_per_run: 10
+  max_commands_per_run: 50
